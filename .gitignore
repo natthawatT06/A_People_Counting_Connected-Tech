@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-win/
+
+# Large local assets / generated model files
+*.mp4
+*.mov
+*.avi
+*.pt
+
+# PowerPoint lock/temp files
+~$*.pptx
+
+# Local build artifacts
+artifact-build-manifest.json
+
+# Optional local Streamlit config
+.streamlit/

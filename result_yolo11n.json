@@ -1,0 +1,400 @@
+{
+  "source": "entrance.mov",
+  "output_video": "result_yolo11n.mp4",
+  "model": "yolo11n.pt",
+  "counting_line": {
+    "start": {
+      "x": 0,
+      "y": 540
+    },
+    "end": {
+      "x": 1919,
+      "y": 540
+    }
+  },
+  "roi": null,
+  "direction_filter": "both",
+  "number_of_people": 76,
+  "events": [
+    {
+      "track_id": 2,
+      "frame_index": 17,
+      "direction": "negative"
+    },
+    {
+      "track_id": 3,
+      "frame_index": 79,
+      "direction": "positive"
+    },
+    {
+      "track_id": 6,
+      "frame_index": 111,
+      "direction": "positive"
+    },
+    {
+      "track_id": 8,
+      "frame_index": 156,
+      "direction": "negative"
+    },
+    {
+      "track_id": 1,
+      "frame_index": 161,
+      "direction": "positive"
+    },
+    {
+      "track_id": 13,
+      "frame_index": 197,
+      "direction": "negative"
+    },
+    {
+      "track_id": 16,
+      "frame_index": 199,
+      "direction": "negative"
+    },
+    {
+      "track_id": 19,
+      "frame_index": 210,
+      "direction": "positive"
+    },
+    {
+      "track_id": 23,
+      "frame_index": 273,
+      "direction": "positive"
+    },
+    {
+      "track_id": 27,
+      "frame_index": 361,
+      "direction": "positive"
+    },
+    {
+      "track_id": 31,
+      "frame_index": 391,
+      "direction": "positive"
+    },
+    {
+      "track_id": 32,
+      "frame_index": 416,
+      "direction": "negative"
+    },
+    {
+      "track_id": 25,
+      "frame_index": 424,
+      "direction": "negative"
+    },
+    {
+      "track_id": 45,
+      "frame_index": 507,
+      "direction": "positive"
+    },
+    {
+      "track_id": 39,
+      "frame_index": 518,
+      "direction": "positive"
+    },
+    {
+      "track_id": 46,
+      "frame_index": 529,
+      "direction": "positive"
+    },
+    {
+      "track_id": 41,
+      "frame_index": 562,
+      "direction": "positive"
+    },
+    {
+      "track_id": 50,
+      "frame_index": 568,
+      "direction": "negative"
+    },
+    {
+      "track_id": 59,
+      "frame_index": 601,
+      "direction": "positive"
+    },
+    {
+      "track_id": 58,
+      "frame_index": 659,
+      "direction": "positive"
+    },
+    {
+      "track_id": 65,
+      "frame_index": 771,
+      "direction": "positive"
+    },
+    {
+      "track_id": 92,
+      "frame_index": 960,
+      "direction": "positive"
+    },
+    {
+      "track_id": 100,
+      "frame_index": 1052,
+      "direction": "positive"
+    },
+    {
+      "track_id": 86,
+      "frame_index": 1080,
+      "direction": "positive"
+    },
+    {
+      "track_id": 87,
+      "frame_index": 1160,
+      "direction": "positive"
+    },
+    {
+      "track_id": 119,
+      "frame_index": 1234,
+      "direction": "negative"
+    },
+    {
+      "track_id": 116,
+      "frame_index": 1250,
+      "direction": "positive"
+    },
+    {
+      "track_id": 125,
+      "frame_index": 1259,
+      "direction": "positive"
+    },
+    {
+      "track_id": 124,
+      "frame_index": 1293,
+      "direction": "positive"
+    },
+    {
+      "track_id": 105,
+      "frame_index": 1293,
+      "direction": "positive"
+    },
+    {
+      "track_id": 133,
+      "frame_index": 1306,
+      "direction": "positive"
+    },
+    {
+      "track_id": 123,
+      "frame_index": 1308,
+      "direction": "negative"
+    },
+    {
+      "track_id": 131,
+      "frame_index": 1327,
+      "direction": "positive"
+    },
+    {
+      "track_id": 135,
+      "frame_index": 1332,
+      "direction": "negative"
+    },
+    {
+      "track_id": 129,
+      "frame_index": 1336,
+      "direction": "negative"
+    },
+    {
+      "track_id": 137,
+      "frame_index": 1344,
+      "direction": "positive"
+    },
+    {
+      "track_id": 142,
+      "frame_index": 1378,
+      "direction": "negative"
+    },
+    {
+      "track_id": 143,
+      "frame_index": 1420,
+      "direction": "positive"
+    },
+    {
+      "track_id": 150,
+      "frame_index": 1432,
+      "direction": "negative"
+    },
+    {
+      "track_id": 148,
+      "frame_index": 1446,
+      "direction": "positive"
+    },
+    {
+      "track_id": 153,
+      "frame_index": 1452,
+      "direction": "negative"
+    },
+    {
+      "track_id": 159,
+      "frame_index": 1519,
+      "direction": "positive"
+    },
+    {
+      "track_id": 160,
+      "frame_index": 1525,
+      "direction": "positive"
+    },
+    {
+      "track_id": 170,
+      "frame_index": 1599,
+      "direction": "positive"
+    },
+    {
+      "track_id": 168,
+      "frame_index": 1666,
+      "direction": "negative"
+    },
+    {
+      "track_id": 185,
+      "frame_index": 1673,
+      "direction": "positive"
+    },
+    {
+      "track_id": 177,
+      "frame_index": 1692,
+      "direction": "positive"
+    },
+    {
+      "track_id": 180,
+      "frame_index": 1694,
+      "direction": "negative"
+    },
+    {
+      "track_id": 192,
+      "frame_index": 1743,
+      "direction": "positive"
+    },
+    {
+      "track_id": 195,
+      "frame_index": 1805,
+      "direction": "positive"
+    },
+    {
+      "track_id": 200,
+      "frame_index": 1816,
+      "direction": "negative"
+    },
+    {
+      "track_id": 199,
+      "frame_index": 1843,
+      "direction": "positive"
+    },
+    {
+      "track_id": 193,
+      "frame_index": 1909,
+      "direction": "negative"
+    },
+    {
+      "track_id": 166,
+      "frame_index": 1939,
+      "direction": "negative"
+    },
+    {
+      "track_id": 211,
+      "frame_index": 1966,
+      "direction": "positive"
+    },
+    {
+      "track_id": 214,
+      "frame_index": 1977,
+      "direction": "positive"
+    },
+    {
+      "track_id": 222,
+      "frame_index": 1981,
+      "direction": "positive"
+    },
+    {
+      "track_id": 225,
+      "frame_index": 1984,
+      "direction": "negative"
+    },
+    {
+      "track_id": 229,
+      "frame_index": 2024,
+      "direction": "positive"
+    },
+    {
+      "track_id": 228,
+      "frame_index": 2025,
+      "direction": "positive"
+    },
+    {
+      "track_id": 216,
+      "frame_index": 2048,
+      "direction": "negative"
+    },
+    {
+      "track_id": 233,
+      "frame_index": 2058,
+      "direction": "positive"
+    },
+    {
+      "track_id": 227,
+      "frame_index": 2061,
+      "direction": "positive"
+    },
+    {
+      "track_id": 232,
+      "frame_index": 2118,
+      "direction": "positive"
+    },
+    {
+      "track_id": 234,
+      "frame_index": 2155,
+      "direction": "positive"
+    },
+    {
+      "track_id": 231,
+      "frame_index": 2169,
+      "direction": "positive"
+    },
+    {
+      "track_id": 238,
+      "frame_index": 2225,
+      "direction": "positive"
+    },
+    {
+      "track_id": 250,
+      "frame_index": 2244,
+      "direction": "positive"
+    },
+    {
+      "track_id": 248,
+      "frame_index": 2253,
+      "direction": "positive"
+    },
+    {
+      "track_id": 253,
+      "frame_index": 2292,
+      "direction": "negative"
+    },
+    {
+      "track_id": 265,
+      "frame_index": 2294,
+      "direction": "negative"
+    },
+    {
+      "track_id": 271,
+      "frame_index": 2330,
+      "direction": "negative"
+    },
+    {
+      "track_id": 275,
+      "frame_index": 2363,
+      "direction": "negative"
+    },
+    {
+      "track_id": 278,
+      "frame_index": 2392,
+      "direction": "positive"
+    },
+    {
+      "track_id": 286,
+      "frame_index": 2512,
+      "direction": "positive"
+    },
+    {
+      "track_id": 292,
+      "frame_index": 2530,
+      "direction": "positive"
+    }
+  ]
+}
